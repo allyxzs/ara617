@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="380" viewBox="0 0 820 380">
+  <rect width="820" height="380" fill="#f7efdc"/>
+  <text x="410" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="27" font-weight="bold" fill="#3a2c1c">ARA 617 · plano de sincronização da demo</text>
+  <text x="410" y="76" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#6b5636">5 notas entre app A e app B (simulação local) — marcadores ligados por barbante</text>
+  <g>
+    <path d="M 95 310 L 95 210 L 150 232 L 205 210 L 205 310 Z" fill="#4a7c59"/>
+    <text x="150" y="198" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#3a2c1c">1</text>
+    <text x="150" y="338" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#3a2c1c">iguais</text>
+  </g>
+  <g>
+    <path d="M 265 310 L 265 110 L 320 132 L 375 110 L 375 310 Z" fill="#2f5d8a"/>
+    <text x="320" y="98" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#3a2c1c">2</text>
+    <text x="320" y="338" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#3a2c1c">cópias</text>
+  </g>
+  <g>
+    <path d="M 435 310 L 435 210 L 490 232 L 545 210 L 545 310 Z" fill="#c98a2d"/>
+    <text x="490" y="198" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#3a2c1c">1</text>
+    <text x="490" y="338" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#3a2c1c">atualizações</text>
+  </g>
+  <g>
+    <path d="M 605 310 L 605 210 L 660 232 L 715 210 L 715 310 Z" fill="#b03a3a"/>
+    <text x="660" y="198" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#3a2c1c">1</text>
+    <text x="660" y="338" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#3a2c1c">conflitos</text>
+  </g>
+  <path d="M 150 244 Q 235 290 320 144 Q 405 290 490 244 Q 575 290 660 244" fill="none" stroke="#8a6d3b" stroke-width="3" stroke-dasharray="7 5" stroke-linecap="round"/>
+  <circle cx="150" cy="244" r="6" fill="#8a6d3b" stroke="#5d4722" stroke-width="2"/>
+  <circle cx="320" cy="144" r="6" fill="#8a6d3b" stroke="#5d4722" stroke-width="2"/>
+  <circle cx="490" cy="244" r="6" fill="#8a6d3b" stroke="#5d4722" stroke-width="2"/>
+  <circle cx="660" cy="244" r="6" fill="#8a6d3b" stroke="#5d4722" stroke-width="2"/>
+  <line x1="60" y1="310" x2="760" y2="310" stroke="#8a6d3b" stroke-width="3"/>
+</svg>
